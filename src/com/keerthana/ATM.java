@@ -1,4 +1,4 @@
-package com.sjprogramming;
+package com.keerthana;
 
 public class ATM {
     private double balance;
